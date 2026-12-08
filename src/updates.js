@@ -19,6 +19,13 @@
  * all of this, and that no entry carries an em or en dash. */
 var UPDATES = [
   {
+    id: 'reps-2026-12-08', date: '2026-12-08', kind: 'site',
+    head: 'Who backs the bills, refreshed',
+    title: 'The representatives snapshot is refreshed as of 8 December: 118 House members and 20 senators now marked as sponsor or cosponsor.',
+    body: 'Rebuilt after the weekly watcher found both bills had moved: Rep. Brittany Pettersen signed on to H.R. 3069 on 1 December, and Sen. Tammy Duckworth signed on to S. 1506 on 19 November, so the rep card now shows each of them backing their bill. Membership also moved in Oklahoma: Sen. Kevin Hern, formerly the OK-1 House member, succeeded Sen. Alan Armstrong on 30 November, and Rep. Mark Tedford was seated in the OK-1 seat Hern left the same day. Neither has signed either bill. Florida&rsquo;s 20th and Texas&rsquo;s 23rd are still vacant. Every cosponsor claim on the card carries the new as-of date.',
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
     id: 'hr3069-cosponsors-2026-12-01', date: '2026-12-01', kind: 'world',
     head: 'H.R. 3069 gains a 119th cosponsor',
     title: 'H.R. 3069 gained a cosponsor: Rep. Brittany Pettersen of Colorado signed on 1 December, bringing the House bill to 119.',
