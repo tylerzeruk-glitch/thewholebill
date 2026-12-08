@@ -19,6 +19,29 @@
  * all of this, and that no entry carries an em or en dash. */
 var UPDATES = [
   {
+    id: 'reps-2026-12-08', date: '2026-12-08', kind: 'site',
+    head: 'Who backs the bills, refreshed',
+    title: 'The representatives snapshot is refreshed as of 8 December: 118 House members and 20 senators now marked as sponsor or cosponsor.',
+    body: 'Rebuilt after the weekly watcher found both bills had moved: Rep. Brittany Pettersen signed on to H.R. 3069 on 1 December, and Sen. Tammy Duckworth signed on to S. 1506 on 19 November, so the rep card now shows each of them backing their bill. Membership also moved in Oklahoma: Sen. Kevin Hern, formerly the OK-1 House member, succeeded Sen. Alan Armstrong on 30 November, and Rep. Mark Tedford was seated in the OK-1 seat Hern left the same day. Neither has signed either bill. Florida&rsquo;s 20th and Texas&rsquo;s 23rd are still vacant. Every cosponsor claim on the card carries the new as-of date.',
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
+    id: 'hr3069-cosponsors-2026-12-01', date: '2026-12-01', kind: 'world',
+    head: 'H.R. 3069 gains a 119th cosponsor',
+    title: 'H.R. 3069 gained a cosponsor: Rep. Brittany Pettersen of Colorado signed on 1 December, bringing the House bill to 119.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for H.R. 3069, updated 2 December, lists 119 cosponsors alongside the sponsor, up from 118. The bill has not moved out of committee; its latest action is still the 29 April 2025 referral.',
+    source: { title: 'govinfo BILLSTATUS, H.R. 3069, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3069.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
+    id: 'sen1506-cosponsors-2026-11-19', date: '2026-11-19', kind: 'world',
+    head: 'S. 1506 gains a 19th cosponsor',
+    title: 'S. 1506 gained a cosponsor: Sen. Tammy Duckworth of Illinois signed on 19 November, bringing the Senate bill to 19.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for S. 1506, updated 20 November, lists 19 cosponsors alongside the sponsor, up from 18. The bill has not moved out of committee; its latest action is still the 29 April 2025 referral.',
+    source: { title: 'govinfo BILLSTATUS, S. 1506, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1506.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
     id: 'who-pays-the-rest', date: '2026-11-14', kind: 'site',
     head: 'New: who pays the rest',
     title: 'New explainer under universal coverage: who pays the part of the bill your household no longer pays.',
