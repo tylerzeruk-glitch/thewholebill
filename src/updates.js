@@ -19,6 +19,30 @@
  * all of this, and that no entry carries an em or en dash. */
 var UPDATES = [
   {
+    id: 'kff-enrollment-decline-2026', date: '2026-12-10', kind: 'world',
+    head: 'KFF: enrollment down 21% in a year',
+    title: 'KFF estimates individual market enrollment fell 21%, about 5.2 million people, from September 2025 to September 2026.',
+    body: 'KFF&rsquo;s tracking analysis, published 10 December 2026, estimates enrollment in the individual health insurance market fell from 25.2 million to 20.0 million between the third quarters of 2025 and 2026, a drop of about 5.2 million people, or 21%. About nine in ten people with individual market coverage buy it through the ACA Marketplaces this calculator prices. KFF ties the decline to the expiration of the enhanced premium tax credits and other policy changes, without isolating how much each factor accounts for: a KFF survey found about one in six returning enrollees were not confident they could afford a full year of premiums in 2026, and CMS separately cancelled coverage for 760,000 people it said were fraudulently enrolled.',
+    source: { title: 'KFF, Individual Insurance Market Enrollment Declined by 21% Through September 2026', url: 'https://www.kff.org/affordable-care-act/individual-insurance-market-enrollment-declined-by-21-through-september-2026/' },
+    see: { id: 'credit', text: 'The premium tax credit' }
+  },
+  {
+    id: 'hr3069-cosponsors-2026-12-09', date: '2026-12-09', kind: 'world',
+    head: 'H.R. 3069 gains two cosponsors',
+    title: 'H.R. 3069 gained two cosponsors: Rep. Brittany Pettersen of Colorado on 1 December and Rep. Sarah McBride of Delaware on 8 December, bringing the House bill to 120.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for H.R. 3069, updated 9 December, lists 120 cosponsors alongside the sponsor, up from 118. The bill has not moved out of committee; its latest action is still the 29 April 2025 referral.',
+    source: { title: 'govinfo BILLSTATUS, H.R. 3069, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3069.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
+    id: 's1506-cosponsors-2026-12-09', date: '2026-12-09', kind: 'world',
+    head: 'S. 1506 gains two cosponsors',
+    title: 'S. 1506 gained two cosponsors: Sen. Tammy Duckworth of Illinois on 19 November and Sen. Andy Kim of New Jersey on 8 December, bringing the Senate bill to 20.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for S. 1506, updated 9 December, lists 20 cosponsors alongside the sponsor, Sen. Bernie Sanders, up from 18. The bill is still with the Finance Committee, where it was referred on 29 April 2025.',
+    source: { title: 'govinfo BILLSTATUS, S. 1506, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1506.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
     id: 'who-pays-the-rest', date: '2026-11-14', kind: 'site',
     head: 'New: who pays the rest',
     title: 'New explainer under universal coverage: who pays the part of the bill your household no longer pays.',
