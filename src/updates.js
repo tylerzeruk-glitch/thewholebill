@@ -19,6 +19,22 @@
  * all of this, and that no entry carries an em or en dash. */
 var UPDATES = [
   {
+    id: 'hr3069-cosponsors-2026-12-09', date: '2026-12-09', kind: 'world',
+    head: 'H.R. 3069: two new cosponsors',
+    title: 'H.R. 3069 gained two cosponsors: Rep. Brittany Pettersen of Colorado signed on 1 December and Rep. Sarah McBride of Delaware on 8 December, bringing the House bill to 120.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for H.R. 3069, updated 9 December, lists 120 cosponsors alongside the sponsor, up from 118. The bill has not moved out of committee; its latest action is still the 29 April 2025 referral.',
+    source: { title: 'govinfo BILLSTATUS, H.R. 3069, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3069.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
+    id: 's1506-cosponsors-2026-12-09', date: '2026-12-09', kind: 'world',
+    head: 'S. 1506: two new cosponsors',
+    title: 'S. 1506 gained two cosponsors: Sen. Tammy Duckworth of Illinois signed on 19 November and Sen. Andy Kim of New Jersey on 8 December, bringing the Senate bill to 20.',
+    body: 'Govinfo&rsquo;s BILLSTATUS record for S. 1506, updated 9 December, lists 20 cosponsors alongside the sponsor, Sen. Bernie Sanders, up from 18. The bill is still with the Finance Committee, where it was referred on 29 April 2025.',
+    source: { title: 'govinfo BILLSTATUS, S. 1506, 119th Congress', url: 'https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1506.xml' },
+    see: { id: 'src-congress', text: 'Members and cosponsors' }
+  },
+  {
     id: 'who-pays-the-rest', date: '2026-11-14', kind: 'site',
     head: 'New: who pays the rest',
     title: 'New explainer under universal coverage: who pays the part of the bill your household no longer pays.',
